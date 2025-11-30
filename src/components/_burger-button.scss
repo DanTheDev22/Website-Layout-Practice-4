@@ -1,0 +1,8 @@
+@use '../styles/mixins';
+@use '../styles/media';
+
+.burger-button {
+  @include mixins.reset-button;
+  color: var(--color-light);
+  padding-left: 19px;
+}

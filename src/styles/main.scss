@@ -4,3 +4,21 @@
 @use 'globals';
 @use 'utils';
 @use 'variables';
+
+@use '../components/header';
+@use '../components/section';
+@use '../components/button';
+@use '../components/icon';
+@use '../components/logo';
+@use '../components/lang-selector';
+@use '../components/burger-button';
+@use '../components/mobile-overlay';
+@use '../components/hero';
+@use '../components/intro';
+@use '../components/features';
+@use '../components/requirements';
+@use '../components/specs';
+@use '../components/section-group';
+@use '../components/quotes';
+@use '../components/newsletter';
+@use '../components/footer';

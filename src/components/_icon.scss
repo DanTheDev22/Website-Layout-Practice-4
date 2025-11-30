@@ -1,0 +1,6 @@
+@use '../styles/media';
+@use '../styles/mixins';
+
+.icon {
+  @include mixins.square(30px);
+}

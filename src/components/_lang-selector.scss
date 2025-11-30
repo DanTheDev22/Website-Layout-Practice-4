@@ -1,0 +1,46 @@
+@use '../styles/media';
+@use '../styles/mixins';
+
+.lang-selector {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  position: relative;
+  &__text {
+    color: var(--color-light);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  &__button {
+    @include mixins.reset-button;
+
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    &::after {
+      content: '';
+      position: absolute;
+      height: 30px;
+      width: 1px;
+      opacity: 0.5;
+      top: 50%;
+      transform: translateY(-50%);
+      right: -20px;
+      background-color: var(--color-light);
+      cursor: default;
+
+      @include media.mobile {
+        right: -12px;
+      }
+    }
+  }
+
+  svg {
+    color: var(--color-light);
+  }
+}

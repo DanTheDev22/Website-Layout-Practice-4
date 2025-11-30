@@ -1,0 +1,108 @@
+.features {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url('/src/assets/images/bg-3.png');
+
+  .section__body {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+  }
+
+  &__header {
+    padding-top: 170px;
+
+    &-title,
+    &-subtitle {
+      color: var(--color-light);
+      font-family: var(--second-family), sans-serif;
+      letter-spacing: 2px;
+    }
+
+    &-subtitle {
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+  }
+
+  &__body {
+    padding-top: 70px;
+    padding-bottom: 250px;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    padding-left: 40px;
+  }
+
+  &__item {
+    max-width: 360px;
+    position: relative;
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 18px;
+      left: -40px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 1px solid var(--color-light);
+    }
+
+    &.is-active::before {
+      background-color: var(--color-light);
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      top: 32px; // pleacă de sub cercul de sus
+      left: -34px; // aliniat pe centru cu cercul
+      width: 2px;
+      height: 0;
+      background-color: var(--color-light);
+      transition: height 0.3s ease;
+      opacity: 0;
+    }
+
+    &.is-active::after {
+      height: 140px; // se întinde până la următorul punct
+      opacity: 1;
+    }
+
+    &:last-child::after {
+      display: none;
+    }
+  }
+
+  &__accordion {
+    &-title {
+      color: var(--color-accent);
+      font-family: var(--second-family), sans-serif;
+      letter-spacing: 2px;
+    }
+
+    &-body {
+      color: var(--color-light);
+      text-align: justify;
+      font-weight: 400;
+      line-height: 1.2;
+    }
+  }
+}
+
+.features__accordion-header {
+  list-style: none; /* elimină bullet-ul implicit */
+  display: flex;
+  justify-content: flex-start; /* mută textul în dreapta */
+  cursor: pointer;
+}
+summary::-webkit-details-marker {
+  display: none;
+} /* ascunde săgeata implicită în Chrome */
+summary::-moz-list-bullet {
+  display: none;
+} /* Firefox */

@@ -1,0 +1,13 @@
+@use '../styles/media';
+@use '../styles/mixins';
+
+.button {
+  background: var(--color-accent-alt);
+  border-radius: 4px;
+  max-width: 260px;
+
+  @include media.mobile {
+    max-width: 215px;
+    height: 44px;
+  }
+}

@@ -1,0 +1,64 @@
+@use '../styles/media';
+@use '../styles/mixins';
+
+.header {
+  padding-top: 20px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  width: 100%;
+  background: transparent;
+
+  @include media.mobile {
+    padding-top: 10px;
+  }
+
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    @include media.desktop {
+      padding-inline: 20px;
+    }
+
+    @include media.mobile {
+      height: 52px;
+    }
+  }
+
+  &__menu {
+    &-list {
+      display: flex;
+      column-gap: 40px;
+
+      @include media.tablet {
+        column-gap: 20px;
+      }
+    }
+
+    &-item {
+      padding-block: 10px;
+    }
+
+    &-link {
+      @include mixins.reset-link;
+      font-size: 12px;
+      text-transform: uppercase;
+      color: var(--color-light);
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+  }
+
+  &__controls {
+    display: flex;
+    align-items: center;
+    column-gap: 20px;
+  }
+
+  &__social:first-of-type {
+    margin-left: 23px;
+  }
+}

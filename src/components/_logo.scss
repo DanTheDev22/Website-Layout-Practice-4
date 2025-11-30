@@ -1,0 +1,10 @@
+@use '../styles/mixins';
+@use '../styles/media';
+
+.logo__image {
+  @include mixins.square(55px);
+
+  @include media.mobile-s {
+    @include mixins.square(40px);
+  }
+}

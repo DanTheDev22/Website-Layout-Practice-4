@@ -1,12 +1,586 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SOS</title>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SOS</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__inner container">
+        <a class="header__logo logo" href="#">
+          <img
+            src="src/assets/images/logo.png"
+            alt="SOS Logo"
+            class="logo__image"
+            width="55"
+            height="55"
+          />
+        </a>
 
-</body>
-<script src="src/main.js" type="module"></script>
+        <nav class="header__menu hidden-mobile">
+          <ul class="header__menu-list">
+            <li class="header__menu-item">
+              <a class="header__menu-link" href="#">Main</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__menu-link" href="#">About</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__menu-link" href="#">Game Features</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__menu-link" href="#">System Requirements</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__menu-link" href="#">Quotes</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__controls">
+          <div class="lang-selector">
+            <button class="lang-selector__button" type="button">
+              <span class="lang-selector__text">ENG</span>
+              <svg
+                width="9"
+                height="5"
+                viewBox="0 0 9 5"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M0.699951 0.700012L4.3478 3.90039L7.995 0.700012"
+                  stroke="white"
+                  stroke-width="1.4"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </button>
+
+            <ul class="lang-selector__list visually-hidden">
+              <li class="lang-selector__item" data-lang="rus">RUS</li>
+              <li class="lang-selector__item" data-lang="fra">FRA</li>
+              <li class="lang-selector__item" data-lang="deu">DEU</li>
+            </ul>
+          </div>
+
+          <a href="" class="header__social hidden-mobile">
+            <img
+              src="src/assets/icons/xbox icon.svg"
+              alt="xbox"
+              class="icon"
+              width="30"
+              height="30"
+            />
+          </a>
+          <a href="" class="header__social hidden-mobile">
+            <img
+              src="src/assets/icons/steam icon.svg"
+              alt="steam"
+              class="icon"
+              width="30"
+              height="30"
+            />
+          </a>
+
+          <button
+            class="burger-button visible-mobile"
+            type="button"
+            onclick="mobileOverlay.showModal()"
+          >
+            <span class="visually-hidden">Open navigation menu</span>
+            <svg
+              width="24"
+              height="18"
+              viewBox="0 0 24 18"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect x="8.90234" y="15" width="14.585" height="2.5" rx="1.25" fill="white" />
+              <rect y="7.5" width="23.4873" height="2.5" rx="1.25" fill="white" />
+              <rect width="23.4873" height="2.5" rx="1.25" fill="white" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="section hero">
+        <div class="section__body container">
+          <div class="hero__body">
+            <h1 class="hero__title h1">Survive at all costs</h1>
+            <h2 class="hero__subtitle h3">Experience new social battle royale game</h2>
+
+            <a class="hero__button button" href="">
+              <span class="hero__button-title">Buy Now on Steam</span>
+              <span class="hero__button-price">$14.99</span>
+            </a>
+          </div>
+          <div class="hero__bottom">
+            <a href="" class="hero__bottom-link">
+              <span class="hero__bottom-text">The story</span>
+              <svg
+                width="23"
+                height="11"
+                viewBox="0 0 23 11"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M21.2544 1H1L11.0138 9.16912L21.2544 1Z"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+
+            <div class="hero__pagination visible-mobile">
+              <ul class="hero__pagination-list">
+                <li class="hero__pagination-item is-active">
+                  <button class="hero__pagination-button">
+                    <span class="visually-hidden">First Slide</span>
+                  </button>
+                </li>
+                <li class="hero__pagination-item">
+                  <button class="hero__pagination-button">
+                    <span class="visually-hidden">Second Slide</span>
+                  </button>
+                </li>
+                <li class="hero__pagination-item">
+                  <button class="hero__pagination-button">
+                    <span class="visually-hidden">Third Slide</span>
+                  </button>
+                </li>
+                <li class="hero__pagination-item">
+                  <button class="hero__pagination-button">
+                    <span class="visually-hidden">Fourth Slide</span>
+                  </button>
+                </li>
+                <li class="hero__pagination-item">
+                  <button class="hero__pagination-button--next">
+                    <span class="visually-hidden">Next button</span>
+                    <svg
+                      width="43"
+                      height="8"
+                      viewBox="0 0 43 8"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M42.233 4.15753L37.5315 0.599121V4.15753V7.40022L42.233 4.15753Z"
+                        fill="white"
+                      />
+                      <path
+                        d="M0.599121 4.15753H37.5315M37.5315 0.599121L42.233 4.15753L37.5315 7.40022V0.599121Z"
+                        stroke="white"
+                        stroke-width="1.19824"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </button>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro">
+        <div class="section__body container">
+          <div class="intro__body">
+            <h2 class="intro__title h3">What is SOS?</h2>
+            <h3 class="intro__subtitle h1">social battle royale game</h3>
+            <div class="intro__divider"></div>
+            <p class="intro__text">
+              Each round, <strong>you</strong> and <strong>15</strong> other contestants compete to
+              escape a deadly island filled with monsters. The trick is:
+              <strong>three</strong> people can survive. Will you run solo or form friendships with
+              others to escape?
+            </p>
+            <p class="intro__text">
+              Making the right decisions could be the difference between life and death.
+            </p>
+          </div>
+          <div class="intro__slider">
+            <button class="intro__slider-button--prev" type="button">
+              <svg
+                width="18"
+                height="38"
+                viewBox="0 0 18 38"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M15.425 35.7558L15.425 1.68237L1.68238 18.5283L15.425 35.7558Z"
+                  stroke="white"
+                  stroke-width="3.36454"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <div class="intro__slides-wrapper">
+              <div class="intro__slides">
+                <div class="intro__slide card--active" id="slide1">
+                  <img src="src/assets/images/screenshot 1.jpg" alt="" />
+                </div>
+                <div class="intro__slide" id="slide2">
+                  <img src="src/assets/images/screenshot 2.jpg" alt="" />
+                </div>
+                <div class="intro__slide" id="slide3">
+                  <img src="src/assets/images/screenshot 3.jpg" alt="" />
+                </div>
+                <div class="intro__slide" id="slide4">
+                  <img src="src/assets/images/screenshot 1.jpg" alt="" />
+                </div>
+                <div class="intro__slide" id="slide5">
+                  <img src="src/assets/images/screenshot 1.jpg" alt="" />
+                </div>
+              </div>
+              <div class="intro__pagination">
+                <ul class="intro__pagination-list">
+                  <li class="intro__pagination-item">
+                    <button class="intro__pagination-button intro__pagination-button--active">
+                      <span class="visually-hidden">First Slide</span>
+                    </button>
+                  </li>
+                  <li class="intro__pagination-item">
+                    <button class="intro__pagination-button">
+                      <span class="visually-hidden">Second Slide</span>
+                    </button>
+                  </li>
+                  <li class="intro__pagination-item">
+                    <button class="intro__pagination-button">
+                      <span class="visually-hidden">Third Slide</span>
+                    </button>
+                  </li>
+                  <li class="intro__pagination-item">
+                    <button class="intro__pagination-button">
+                      <span class="visually-hidden">Fourth Slide</span>
+                    </button>
+                  </li>
+                  <li class="intro__pagination-item">
+                    <button class="intro__pagination-button">
+                      <span class="visually-hidden">Fifth Slide</span>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <button class="intro__slider-button--next" type="button">
+              <svg
+                width="18"
+                height="38"
+                viewBox="0 0 18 38"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M1.68237 1.68235L1.68237 35.7557L15.425 18.9098L1.68237 1.68235Z"
+                  stroke="white"
+                  stroke-width="3.36454"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section features">
+        <div class="section__body container">
+          <div class="features__inner">
+            <div class="features__header">
+              <h2 class="features__header-title h3">What’s so special?</h2>
+              <h3 class="features__header-subtitle h1">features</h3>
+            </div>
+            <div class="features__body">
+              <ul class="features__list">
+                <li class="features__item">
+                  <div class="features__accordion">
+                    <div class="features__accordion-header">
+                      <h3 class="features__accordion-title h2">SURVIVE AT ALL COSTS</h3>
+                    </div>
+                    <div class="features__accordion-body">
+                      <p>
+                        You have 30 minutes to find a relic, signal for extraction, and grab one of
+                        three spots on the rescue chopper.
+                      </p>
+                    </div>
+                  </div>
+                </li>
+                <li class="features__item">
+                  <div class="features__accordion">
+                    <div class="features__accordion-header">
+                      <h3 class="features__accordion-title h2">CREATE ALLIES AND ENEMIES</h3>
+                    </div>
+                    <div class="features__accordion-body">
+                      <p>
+                        You have 30 minutes to find a relic, signal for extraction, and grab one of
+                        three spots on the rescue chopper.
+                      </p>
+                    </div>
+                  </div>
+                </li>
+                <li class="features__item">
+                  <div class="features__accordion">
+                    <div class="features__accordion-header">
+                      <h3 class="features__accordion-title h2">IMPRESS THE AUDIENCE</h3>
+                    </div>
+                    <div class="features__accordion-body">
+                      <p>
+                        You have 30 minutes to find a relic, signal for extraction, and grab one of
+                        three spots on the rescue chopper.
+                      </p>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section requirements">
+        <div class="section__body container">
+          <div class="requirements__header">
+            <h2 class="requirements__title h3">Can My Computer Run this game?</h2>
+            <h3 class="requirements__subtitle h1">system requirements</h3>
+          </div>
+
+          <div class="requirements__body">
+            <div class="specs">
+              <div class="specs__item">
+                <h3 class="specs__label">OS:</h3>
+                <p class="specs__value">Windows 7 64-bit only (No OSX support at this time)</p>
+              </div>
+
+              <div class="specs__item">
+                <h3 class="specs__label">Processor:</h3>
+                <p class="specs__value">Intel Core 2 Duo @ 2.4 GHZ or AMD Athlon X2 @ 2.8 GHZ</p>
+              </div>
+
+              <div class="specs__item">
+                <h3 class="specs__label">Memory:</h3>
+                <p class="specs__value">8 GB RAM</p>
+              </div>
+
+              <div class="specs__item">
+                <h3 class="specs__label">Storage:</h3>
+                <p class="specs__value">8 GB available space</p>
+              </div>
+
+              <div class="specs__item specs__item--wide">
+                <h3 class="specs__label">Graphics:</h3>
+                <p class="specs__value">
+                  NVIDIA GeForce GTX 660 2GB or AMD Radeon HD 7850 2GB DirectX11 (Shader Model 5)
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-group">
+        <section class="section quotes">
+          <div class="section__body container">
+            <header class="quotes__header">
+              <h2 class="quotes__title h3">What people think?</h2>
+              <h3 class="quotes__subtitle h1">Press quotes</h3>
+              <p class="quotes__description">
+                Our goal is to create a product and service that you’re satisfied with...
+              </p>
+              <a href="#" class="quotes__button button">
+                <span>Read more testimonials</span>
+              </a>
+            </header>
+
+            <div class="quotes__content">
+              <ul class="quotes__list">
+                <li class="quotes__item">
+                  <div class="quotes__item-header">
+                    <div class="quotes__item-image-wrapper">
+                      <img
+                        class="quotes__item-image"
+                        src="src/assets/images/com-1.jpg"
+                        alt="Profile photo"
+                        width="65"
+                        height="65"
+                      />
+                    </div>
+
+                    <div class="quotes__item-info">
+                      <div class="quotes__item-header-info">
+                        <strong class="quotes__item-name h3">EVAN LAHTI</strong>
+                        <a href="#" class="quotes__item-link">
+                          <svg
+                            width="19"
+                            height="14"
+                            viewBox="0 0 19 14"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              opacity="0.3"
+                              d="M18.025 1.65741C17.35 1.94305 16.6341 2.13057 15.9011 2.21376C16.6635 1.77589 17.25 1.08391 17.5259 0.258178C16.8001 0.669862 16.0059 0.959909 15.1777 1.11578C14.4788 0.40239 13.5014 -0.00169113 12.4788 5.32016e-06C10.4374 5.32016e-06 8.78057 1.58201 8.78057 3.53353C8.78057 3.81082 8.81323 4.08108 8.87716 4.33915C5.80334 4.19154 3.07911 2.78528 1.25483 0.64692C0.93629 1.16821 0.754598 1.77589 0.754598 2.42368C0.754598 3.64915 1.4072 4.73097 2.39926 5.3648C1.81189 5.3476 1.23741 5.19601 0.724009 4.92275V4.96782C0.724009 6.67951 1.99885 8.10787 3.68973 8.43319C3.14516 8.57412 2.57417 8.59479 2.02 8.49364C2.49079 9.89782 3.85694 10.9193 5.47446 10.949C4.20905 11.8953 2.61476 12.4613 0.881783 12.4613C0.587106 12.461 0.292693 12.4445 0 12.4118C1.63638 13.4142 3.5806 14 5.6688 14C12.4708 14 16.1897 8.6141 16.1897 3.94348C16.1897 3.79071 16.1897 3.63794 16.1782 3.48627C16.9018 2.98587 17.5268 2.36664 18.0239 1.65741H18.025Z"
+                              fill="white"
+                            />
+                          </svg>
+                        </a>
+                      </div>
+                      <p class="quotes__item-role">PC Gamer</p>
+                    </div>
+                  </div>
+
+                  <blockquote class="quotes__item-quote">
+                    “One of my gaming highlights of the year.”
+                  </blockquote>
+
+                  <footer class="quotes__item-date">
+                    <time>October 18, 2018</time>
+                  </footer>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="section newsletter">
+          <div class="section__body container">
+            <img src="" alt="" class="newsletter__image" />
+            <div class="newsletter__content">
+              <div class="newsletter__header">
+                <h2 class="newsletter__title h3">Want to stay in touch?</h2>
+                <h2 class="newsletter__subtitle h2">newsletter SUBSCRIBE</h2>
+                <p class="newsletter__text">
+                  In order to start receiving our news, all you have to do is enter your email
+                  address. Everything else will be taken care of by us. We will send you emails
+                  containing information about game. We don't spam.
+                </p>
+              </div>
+              <div class="newsletter__body">
+                <form action="" class="newsletter__form">
+                  <label for="newsletter-email">Your email address</label>
+                  <input
+                    type="email"
+                    id="newsletter-email"
+                    name="email"
+                    class="newsletter__input"
+                    required
+                  />
+                  <button type="submit" class="newsletter__button button">
+                    <span>Subscribe now</span>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__top">
+          <a class="footer__logo logo" href="#">
+            <img
+              src="src/assets/images/logo.png"
+              alt="SOS Logo"
+              class="logo__image"
+              width="55"
+              height="55"
+            />
+          </a>
+
+          <nav class="footer__menu">
+            <ul class="footer__menu-list">
+              <li class="footer__menu-item">
+                <a class="footer__menu-link" href="#">Main</a>
+              </li>
+              <li class="footer__menu-item">
+                <a class="footer__menu-link" href="#">About</a>
+              </li>
+              <li class="footer__menu-item">
+                <a class="footer__menu-link" href="#">Game Features</a>
+              </li>
+              <li class="footer__menu-item">
+                <a class="footer__menu-link" href="#">System Requirements</a>
+              </li>
+              <li class="footer__menu-item">
+                <a class="footer__menu-link" href="#">Quotes</a>
+              </li>
+            </ul>
+          </nav>
+
+          <ul class="footer__socials-list">
+            <li class="footer__socials-item">
+              <a href="" class="footer__socials-link"> </a>
+            </li>
+            <li class="footer__socials-item">
+              <a href="" class="footer__socials-link"> </a>
+            </li>
+            <li class="footer__socials-item">
+              <a href="" class="footer__socials-link"> </a>
+            </li>
+            <li class="footer__socials-item">
+              <a href="" class="footer__socials-link"> </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__copyright">&copy; 2018 Outpost Games, Inc. All Rights Reserve</p>
+
+          <ul class="footer__policy-list">
+            <li class="footer__policy-item">
+              <a href="" class="footer__policy-link"> </a>
+            </li>
+            <li class="footer__policy-item">
+              <a href="" class="footer__policy-link"> </a>
+            </li>
+            <li class="footer__policy-item">
+              <a href="" class="footer__policy-link"> </a>
+            </li>
+            <li class="footer__policy-item">
+              <a href="" class="footer__policy-link"> </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <dialog class="mobile-overlay visible-mobile" id="mobileOverlay">
+      <form class="mobile-overlay__close-button-wrapper">
+        <button class="mobile-overlay__close-button cross-button" type="submit">
+          <span class="visually-hidden">Close navigation menu</span>
+        </button>
+      </form>
+      <div class="mobile-overlay__body">
+        <ul class="mobile-overlay__list">
+          <li class="mobile-overlay__item">
+            <a href="" class="mobile-overlay__link">Main</a>
+          </li>
+          <li class="mobile-overlay__item">
+            <a href="" class="mobile-overlay__link">About</a>
+          </li>
+          <li class="mobile-overlay__item">
+            <a href="" class="mobile-overlay__link">Game features</a>
+          </li>
+          <li class="mobile-overlay__item">
+            <a href="" class="mobile-overlay__link">System requirements</a>
+          </li>
+          <li class="mobile-overlay__item">
+            <a href="" class="mobile-overlay__link">Quotes</a>
+          </li>
+        </ul>
+      </div>
+    </dialog>
+  </body>
+  <script src="src/main.js" type="module"></script>
 </html>
