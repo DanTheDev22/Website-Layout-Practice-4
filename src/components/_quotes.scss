@@ -3,6 +3,8 @@
 
 .quotes {
   .section__body {
+    padding-top: 160px;
+    padding-bottom: 150px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -42,11 +44,18 @@
     font-weight: bold;
   }
 
-  /* ===== Listă citate ===== */
   &__list {
     display: flex;
     flex-direction: column;
     gap: 30px;
+  }
+
+  &__item:nth-child(2) {
+    margin-left: -145px;
+  }
+
+  &__item:nth-child(3) {
+    margin-left: -40px;
   }
 
   &__item {
@@ -55,14 +64,12 @@
     background: var(--color-dark-alt-1);
     padding: 15px 20px;
 
-    /* ========== Header item ========== */
     &-header {
       display: flex;
       align-items: center;
       gap: 20px;
     }
 
-    /* ===== Imagine profil ===== */
     &-image-wrapper {
       position: relative;
       width: 65px;
@@ -90,7 +97,6 @@
       }
     }
 
-    /* ===== Info persoană ===== */
     &-info {
       display: flex;
       flex-direction: column;
@@ -116,7 +122,6 @@
       opacity: 0.5;
     }
 
-    /* ===== Text citat ===== */
     &-quote {
       margin-top: 15px;
       color: var(--color-light);

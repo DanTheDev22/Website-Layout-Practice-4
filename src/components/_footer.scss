@@ -1,4 +1,111 @@
+@use '../styles/media';
+@use '../styles/mixins';
+
 .footer {
-  width: 100%;
-  background: var(--color-dark);
+  &__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    padding-bottom: 30px;
+    border-bottom: 1px solid color-mix(in srgb, var(--color-light) 50%, transparent);
+  }
+
+  &__logo {
+    width: 90px;
+    height: 90px;
+    aspect-ratio: 1;
+  }
+
+  &__menu {
+    &-list {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+    }
+
+    &-link {
+      color: var(--color-light);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      line-height: 1;
+      font-weight: 700;
+    }
+  }
+
+  &__socials {
+    &-list {
+      display: flex;
+      align-items: center;
+      gap: 50px;
+    }
+
+    &-link {
+      @include mixins.reset-link;
+
+      color: var(--color-light);
+    }
+  }
+
+  &__bottom {
+    padding-top: 20px;
+    padding-bottom: 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__copyright {
+    color: var(--color-light);
+    opacity: 0.5;
+    font-size: 14px;
+    font-weight: 400;
+  }
+
+  &__policy-list {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+  }
+
+  &__policy-item {
+    position: relative;
+
+    &:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      width: 1px;
+      height: 18px;
+      background-color: var(--color-light);
+      color: var(--color-light);
+      top: 7px;
+      right: -15px;
+    }
+  }
+
+  &__policy-link {
+    @include mixins.reset-link;
+
+    position: relative;
+    color: var(--color-light);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+}
+
+#youtube {
+  color: #ff1313;
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 13px;
+    left: 20px;
+    width: 10px;
+    height: 19px;
+    background-image: url('/src/assets/icons/cursor.svg');
+  }
 }
