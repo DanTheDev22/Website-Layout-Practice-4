@@ -6,6 +6,7 @@
   align-items: center;
   gap: 6px;
   position: relative;
+
   &__text {
     color: var(--color-light);
     font-size: 12px;
@@ -43,4 +44,28 @@
   svg {
     color: var(--color-light);
   }
+}
+
+.lang-selector__list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 6px;
+  background-color: rgb(0 0 0 / 85%);
+  padding: 8px 10px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lang-selector__item {
+  color: var(--color-light);
+  font-size: 12px;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.lang-selector__item:hover {
+  color: var(--color-accent);
 }

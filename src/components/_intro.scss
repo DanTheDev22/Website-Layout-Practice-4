@@ -3,12 +3,31 @@
 
 .intro {
   background-image:
-    linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url('/src/assets/images/bg-2.jpg');
+    linear-gradient(rgb(0 0 0 / 75%), rgb(0 0 0 / 75%)), url('/src/assets/images/bg-2.jpg');
 
   .section__body {
     padding-top: 180px;
     padding-bottom: 140px;
     display: flex;
+    gap: 15px;
+
+    @include media.desktop {
+      padding-inline: 20px;
+      padding-top: 110px;
+      padding-bottom: 80px;
+    }
+
+    @include media.tablet {
+      padding-top: 60px;
+      padding-bottom: 30px;
+    }
+
+    @include media.mobile {
+      padding-top: 20px;
+      padding-bottom: 30px;
+      flex-direction: column;
+      padding-inline: 15px;
+    }
   }
 
   &__body {
@@ -16,6 +35,11 @@
     display: flex;
     flex-direction: column;
     position: relative;
+    gap: 10px;
+
+    @include media.mobile {
+      padding-top: 25px;
+    }
   }
 
   &__body:not(.intro__text) {
@@ -28,36 +52,61 @@
     letter-spacing: 2px;
     font-family: var(--second-family), sans-serif;
     line-height: 1;
+    display: inline-flex;
+
+    @include media.mobile {
+      align-self: center;
+      text-align: center;
+    }
+
+    @include media.mobile-s {
+      align-self: start;
+      text-align: left;
+    }
   }
 
   &__subtitle {
-    max-width: 410px;
-    display: inline;
+    max-width: clamp(200px, 28.41vw, 410px);
     letter-spacing: 3px;
     text-transform: uppercase;
+
+    @include media.mobile {
+      max-width: 300px;
+    }
   }
 
   &__divider {
-    position: absolute;
-    top: 42.5%;
-    left: 0;
     width: 100%;
-    max-width: 710px;
+    max-width: clamp(307px, 49.3vw, 710px);
     height: 3px;
     background-color: var(--color-light);
     border-radius: 4px;
-    z-index: 4;
+    margin-top: 20px; // Control spacing above
+    margin-bottom: 60px; // Control spacing below (your desired 60px)
+
+    @include media.mobile {
+      align-self: center;
+      max-width: 100%;
+      margin-bottom: 30px;
+    }
+
+    @include media.mobile-s {
+      align-self: start;
+    }
   }
 
   &__text {
     color: var(--color-light);
     text-align: justify;
     line-height: 22px;
-    padding-top: 60px;
     padding-left: 185px;
-    display: block;
     max-width: 365px;
     box-sizing: content-box;
+
+    @include media.tablet {
+      padding-left: 0;
+      align-self: center;
+    }
   }
 
   &__text:last-child {
@@ -74,6 +123,29 @@
     display: flex;
     justify-content: space-between;
 
+    @include media.desktop {
+      width: 500px;
+      height: 500px;
+    }
+
+    @include media.desktop-s {
+      width: 450px;
+    }
+
+    @include media.tablet {
+      width: 400px;
+      height: 500px;
+    }
+
+    @include media.mobile {
+      padding-top: 20px;
+    }
+
+    @include media.mobile-s {
+      width: 270px;
+      height: 300px;
+    }
+
     &-button--prev,
     &-button--next {
       @include mixins.reset-button;
@@ -83,6 +155,11 @@
       color: var(--color-light);
       z-index: 10;
       align-self: center;
+
+      @include media.mobile-s {
+        width: 16px;
+        height: 7px;
+      }
     }
   }
 
@@ -106,12 +183,34 @@
     transform-origin: center;
     transition:
       transform 0.45s cubic-bezier(0.4, 0, 0.2, 1),
-      opacity 0.35s ease,
-      filter 0.35s ease;
-
+      opacity 0.45s cubic-bezier(0.4, 0, 0.2, 1),
+      filter 0.45s cubic-bezier(0.4, 0, 0.2, 1);
     opacity: 0;
     transform: translateX(-50%) scale(0.8);
     pointer-events: none;
+
+    @include media.desktop {
+      width: 400px;
+      height: 500px;
+    }
+
+    @include media.desktop-s {
+      width: 350px;
+    }
+
+    @include media.tablet {
+      width: 300px;
+      height: 500px;
+    }
+
+    @include media.mobile {
+      height: 480px;
+    }
+
+    @include media.mobile-s {
+      width: 225px;
+      height: 300px;
+    }
 
     img {
       width: 100%;
@@ -124,10 +223,15 @@
   &__pagination {
     z-index: 10;
     margin-bottom: 25px;
+    padding-inline: 10px;
 
     &-list {
       display: flex;
       column-gap: 50px;
+
+      @include media.mobile-s {
+        column-gap: 15px;
+      }
     }
 
     &-button {
@@ -141,6 +245,21 @@
 
       &--active {
         background-color: var(--color-light);
+        position: relative;
+
+        li:not(:last-child) &::after {
+          content: '';
+          position: absolute;
+          top: 4px;
+          left: 12px;
+          width: 52px;
+          height: 4px;
+          background-color: var(--color-light);
+
+          @include media.mobile-s {
+            width: 17px;
+          }
+        }
       }
     }
   }
@@ -180,7 +299,7 @@
 
 .prev-1 {
   opacity: 0;
-  transform: translateX(-150%) scale(0.85);
+  transform: translateX(-58%) scale(0.9);
   z-index: 1;
   pointer-events: none;
   filter: brightness(0.7);

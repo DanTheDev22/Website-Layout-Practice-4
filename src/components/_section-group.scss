@@ -1,4 +1,13 @@
+@use '../styles/media';
+@use '../styles/mixins';
+
 .section-group {
   background-image:
-    linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url('/src/assets/images/bg-5-6.jpg');
+    linear-gradient(rgb(0 0 0 / 75%), rgb(0 0 0 / 75%)), url('/src/assets/images/bg-5-6.jpg');
+  height: auto;
+  overflow: hidden; // Add this
+
+  @include media.mobile {
+    min-height: unset; // Add this if there's a min-height somewhere
+  }
 }

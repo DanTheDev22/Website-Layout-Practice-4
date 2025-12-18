@@ -10,4 +10,8 @@
     max-width: 215px;
     height: 44px;
   }
+
+  @include media.hover {
+    transform: scale(1.05);
+  }
 }

@@ -1,15 +1,44 @@
+@use '../styles/media';
+@use '../styles/mixins';
+
 .features {
   background-image:
-    linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url('/src/assets/images/bg-3.png');
+    linear-gradient(rgb(0 0 0 / 75%), rgb(0 0 0 / 75%)), url('/src/assets/images/bg-3.png');
+
+  @include media.mobile {
+    min-height: unset;
+    height: auto;
+  }
 
   .section__body {
     display: flex;
     flex-direction: column;
     align-items: end;
+    padding-bottom: 30px;
+
+    @include media.desktop {
+      padding-inline: 20px;
+    }
+
+    @include media.mobile-s {
+      align-items: center;
+    }
   }
 
   &__header {
     padding-top: 170px;
+
+    @include media.tablet {
+      padding-top: 120px;
+    }
+
+    @include media.mobile {
+      padding-top: 100px;
+    }
+
+    @include media.mobile-s {
+      padding-top: 80px;
+    }
 
     &-title,
     &-subtitle {
@@ -27,7 +56,14 @@
 
   &__body {
     padding-top: 70px;
-    padding-bottom: 250px;
+
+    @include media.desktop {
+      padding-top: 50px;
+    }
+
+    @include media.mobile-s {
+      padding-top: 30px;
+    }
   }
 
   &__list {
@@ -50,6 +86,12 @@
       height: 14px;
       border-radius: 50%;
       border: 1px solid var(--color-light);
+      background-color: transparent;
+      transition: background-color 0.3s ease;
+
+      @include media.mobile-s {
+        top: 5px;
+      }
     }
 
     &.is-active::before {
@@ -59,18 +101,20 @@
     &::after {
       content: '';
       position: absolute;
-      top: 32px; // pleacă de sub cercul de sus
-      left: -34px; // aliniat pe centru cu cercul
+      top: 32px;
+      left: -34px;
       width: 2px;
-      height: 0;
       background-color: var(--color-light);
-      transition: height 0.3s ease;
-      opacity: 0;
+      height: 0;
+      transition: height 0.4s ease;
+
+      @include media.mobile-s {
+        top: 18px;
+      }
     }
 
     &.is-active::after {
-      height: 140px; // se întinde până la următorul punct
-      opacity: 1;
+      height: calc(100% + 22px);
     }
 
     &:last-child::after {
@@ -79,10 +123,23 @@
   }
 
   &__accordion {
+    &-header {
+      display: flex;
+      justify-content: flex-start;
+      cursor: pointer;
+      transition: opacity 0.2s ease;
+
+      &:hover {
+        opacity: 0.8;
+      }
+    }
+
     &-title {
       color: var(--color-accent);
       font-family: var(--second-family), sans-serif;
       letter-spacing: 2px;
+      line-height: 1.2;
+      margin: 0;
     }
 
     &-body {
@@ -90,19 +147,36 @@
       text-align: justify;
       font-weight: 400;
       line-height: 1.2;
+      max-height: 0;
+      overflow: hidden;
+      transition:
+        max-height 0.4s ease,
+        padding-top 0.4s ease;
+      padding-top: 0;
+
+      @include media.mobile {
+        max-width: 280px;
+      }
+
+      @include media.mobile-s {
+        max-width: 200px;
+      }
+
+      .features__item.is-active & {
+        padding-top: 15px;
+      }
+
+      p {
+        margin: 0;
+      }
     }
   }
 }
 
-.features__accordion-header {
-  list-style: none; /* elimină bullet-ul implicit */
-  display: flex;
-  justify-content: flex-start; /* mută textul în dreapta */
-  cursor: pointer;
-}
 summary::-webkit-details-marker {
   display: none;
-} /* ascunde săgeata implicită în Chrome */
+}
+
 summary::-moz-list-bullet {
   display: none;
-} /* Firefox */
+}

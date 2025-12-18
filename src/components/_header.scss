@@ -44,11 +44,16 @@
 
     &-link {
       @include mixins.reset-link;
+
       font-size: 12px;
       text-transform: uppercase;
       color: var(--color-light);
       font-weight: 700;
       letter-spacing: 1px;
+
+      @include media.hover {
+        color: var(--color-accent);
+      }
     }
   }
 
@@ -60,5 +65,11 @@
 
   &__social:first-of-type {
     margin-left: 23px;
+  }
+
+  &__social {
+    @include media.hover {
+      opacity: 0.8;
+    }
   }
 }

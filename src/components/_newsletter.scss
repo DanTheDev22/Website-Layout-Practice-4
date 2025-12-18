@@ -2,12 +2,59 @@
 @use '../styles/mixins';
 
 .newsletter {
+  @include media.mobile {
+    min-height: unset;
+    height: auto;
+  }
+
   .section__body {
-    padding-top: 70px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 65px;
+    padding-top: 80px;
+    padding-bottom: 50px;
+
+    @include media.desktop {
+      padding-inline: 20px;
+    }
+
+    @include media.tablet {
+      padding-top: 50px;
+      gap: 30px;
+      padding-inline: 0;
+      padding-right: 20px;
+    }
+
+    @include media.tablet-s {
+      gap: 10px;
+    }
+
+    @include media.mobile {
+      gap: 0;
+      overflow: hidden;
+      padding-bottom: 30px;
+    }
+  }
+
+  &__image {
+    max-width: 100%;
+    height: auto;
+
+    @include media.tablet {
+      margin-left: -60px;
+    }
+
+    @include media.mobile {
+      margin-left: -60px;
+      height: auto;
+      max-height: 400px;
+    }
+
+    @include media.mobile-s {
+      margin-left: -150px;
+      height: 360px;
+    }
   }
 
   &__content {
@@ -18,6 +65,20 @@
     display: flex;
     flex-direction: column;
     gap: 8px;
+
+    @include media.tablet {
+      align-items: center;
+      text-align: center;
+    }
+
+    @include media.mobile {
+      align-items: flex-start;
+      text-align: center;
+    }
+
+    @include media.mobile-s {
+      padding-top: 30px;
+    }
   }
 
   &__title,
@@ -32,13 +93,35 @@
     text-transform: uppercase;
     letter-spacing: 3px;
     white-space: nowrap;
+
+    @include media.tablet {
+      white-space: unset;
+    }
+
+    @include media.mobile {
+      text-align: left;
+    }
   }
 
   &__text {
     color: var(--color-light);
     font-weight: 400;
-    line-height: 22px;
+    line-height: 1.3;
     padding-top: 45px;
+    width: 100%;
+
+    @include media.tablet {
+      padding-top: 20px;
+      text-align: justify;
+    }
+
+    @include media.mobile {
+      padding-top: 10px;
+      text-align: left;
+    }
+
+    @include media.mobile-s {
+    }
   }
 
   &__form {
@@ -46,18 +129,27 @@
     display: flex;
     align-items: center;
     gap: 20px;
+
+    @include media.tablet {
+      padding-top: 30px;
+    }
+
+    @include media.mobile {
+      flex-direction: column;
+    }
   }
 
   &__field {
     position: relative;
-    width: 365px;
+    width: clamp(290px, 25.34vw, 365px);
     height: 60px;
   }
+
   &__input {
     border: none;
     width: 100%;
     height: 100%;
-    background: rgba(255, 255, 255, 0.08);
+    background: rgb(255 255 255 / 8%);
     border-radius: 5px;
     color: var(--color-accent);
     line-height: 1;
@@ -97,5 +189,9 @@
     color: var(--color-dark);
     font-weight: 700;
     border-radius: 4px;
+
+    @include media.mobile {
+      max-width: 290px !important;
+    }
   }
 }

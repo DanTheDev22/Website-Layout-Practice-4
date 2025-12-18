@@ -6,23 +6,17 @@
   --color-accent: #ffb548;
   --color-accent-alt: linear-gradient(181deg, #ffb548 0%, #f3af34 99.52%);
   --color-dark: #1a1917;
-  --color-dark-alt: rgba(0, 0, 0, 0.75);
-  --color-dark-alt-1: rgba(255, 255, 255, 0.08);
-
+  --color-dark-alt: rgb(0 0 0 / 75%);
+  --color-dark-alt-1: rgb(255 255 255 / 8%);
   --border: 1px solid var(--color-light);
   --border-radius: 5px;
   --border-radius-small: 3px;
   --border-radius-large: 10px;
-
   --font-family: 'Open Sans', sans-serif;
   --second-family: 'Bebas Neue', sans-serif;
-
   --container-width: 1200px;
-
   --section-padding-y: 50px;
-
   --input-height: 60px;
   --button-height: 60px;
-
   --transition-duration: 0.2s;
 }

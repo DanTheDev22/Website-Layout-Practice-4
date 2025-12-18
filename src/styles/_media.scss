@@ -1,12 +1,11 @@
 $desktop-above: 1281px;
 $desktop: 1280px;
-
+$desktop-s: 1080px;
 $tablet-above: 1024px;
 $tablet: 1023px;
-
+$tablet-s: 867px;
 $mobile-above: 768px;
 $mobile: 767px;
-
 $mobile-s-above: 481px;
 $mobile-s: 480px;
 
@@ -22,6 +21,12 @@ $mobile-s: 480px;
   }
 }
 
+@mixin desktop-s {
+  @media (max-width: $desktop-s) {
+    @content;
+  }
+}
+
 @mixin tablet-above {
   @media (min-width: $tablet-above) {
     @content;
@@ -30,6 +35,12 @@ $mobile-s: 480px;
 
 @mixin tablet {
   @media (max-width: $tablet) {
+    @content;
+  }
+}
+
+@mixin tablet-s {
+  @media (max-width: $tablet-s) {
     @content;
   }
 }
@@ -64,6 +75,7 @@ $mobile-s: 480px;
       @content;
     }
   }
+
   @media (hover: none) {
     &:active {
       @content;
