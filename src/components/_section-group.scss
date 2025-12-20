@@ -4,10 +4,7 @@
 .section-group {
   background-image:
     linear-gradient(rgb(0 0 0 / 75%), rgb(0 0 0 / 75%)), url('/src/assets/images/bg-5-6.jpg');
+  min-height: 100svh;
   height: auto;
-  overflow: hidden; // Add this
-
-  @include media.mobile {
-    min-height: unset; // Add this if there's a min-height somewhere
-  }
+  overflow: hidden;
 }

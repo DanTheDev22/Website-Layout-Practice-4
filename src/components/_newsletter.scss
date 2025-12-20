@@ -2,11 +2,6 @@
 @use '../styles/mixins';
 
 .newsletter {
-  @include media.mobile {
-    min-height: unset;
-    height: auto;
-  }
-
   .section__body {
     display: flex;
     align-items: center;

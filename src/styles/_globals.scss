@@ -32,12 +32,12 @@ h3 {
 
 h1,
 .h1 {
-  @include mixins.fluid-text(80, 33);
+  @include mixins.fluid-text(48, 33);
 }
 
 h2,
 .h2 {
-  @include mixins.fluid-text(36, 21);
+  @include mixins.fluid-text(28, 21);
 }
 
 h3,

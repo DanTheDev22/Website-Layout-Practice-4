@@ -5,11 +5,6 @@
   background-image:
     linear-gradient(rgb(0 0 0 / 75%), rgb(0 0 0 / 75%)), url('/src/assets/images/bg-4.png');
 
-  @include media.mobile {
-    min-height: unset;
-    height: auto;
-  }
-
   .section__body {
     display: flex;
     flex-direction: column;
