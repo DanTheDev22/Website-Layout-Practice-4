@@ -6,11 +6,6 @@
   background-image: url('/src/assets/images/bg-1.jpg');
   padding-bottom: 50px;
 
-  @include media.mobile {
-    min-height: 100svh;
-    padding-bottom: 0;
-  }
-
   &__body {
     display: flex;
     flex-direction: column;
