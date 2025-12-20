@@ -9,6 +9,6 @@
   background-repeat: no-repeat;
 
   @include media.mobile {
-    min-height: 100svh;
+    min-height: unset;
   }
 }

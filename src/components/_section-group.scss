@@ -9,6 +9,6 @@
   overflow: hidden;
 
   @include media.mobile {
-    min-height: 100svh;
+    min-height: unset;
   }
 }

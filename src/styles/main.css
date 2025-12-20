@@ -219,7 +219,7 @@ h3,
 }
 @media (max-width: 767px) {
   .section {
-    min-height: 100svh;
+    min-height: unset;
   }
 }
 
@@ -1026,7 +1026,7 @@ summary::-moz-list-bullet {
 }
 @media (max-width: 767px) {
   .section-group {
-    min-height: 100svh;
+    min-height: unset;
   }
 }
 
