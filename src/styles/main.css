@@ -217,6 +217,11 @@ h3,
   background-position: center;
   background-repeat: no-repeat;
 }
+@media (max-width: 767px) {
+  .section {
+    min-height: 100svh;
+  }
+}
 
 .button {
   background: var(--color-accent-alt);
@@ -1018,6 +1023,11 @@ summary::-moz-list-bullet {
   min-height: 100vh;
   height: auto;
   overflow: hidden;
+}
+@media (max-width: 767px) {
+  .section-group {
+    min-height: 100svh;
+  }
 }
 
 .quotes .section__body {

@@ -1,7 +1,14 @@
+@use '../styles/media';
+@use '../styles/mixins';
+
 .section {
   min-height: 100vh;
   height: auto;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+
+  @include media.mobile {
+    min-height: 100svh;
+  }
 }
