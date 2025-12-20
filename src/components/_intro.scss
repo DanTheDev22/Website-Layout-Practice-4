@@ -19,12 +19,12 @@
 
     @include media.tablet {
       padding-top: 60px;
-      padding-bottom: 30px;
+      padding-bottom: 60px;
     }
 
     @include media.mobile {
       padding-top: 20px;
-      padding-bottom: 30px;
+      padding-bottom: 60px;
       flex-direction: column;
       padding-inline: 15px;
     }

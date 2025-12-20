@@ -8,7 +8,7 @@
   background-position: center;
   background-repeat: no-repeat;
 
-  @include media.mobile {
+  @include media.tablet {
     min-height: unset;
   }
 }

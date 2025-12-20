@@ -217,7 +217,7 @@ h3,
   background-position: center;
   background-repeat: no-repeat;
 }
-@media (max-width: 767px) {
+@media (max-width: 1023px) {
   .section {
     min-height: unset;
   }
@@ -477,13 +477,13 @@ h3,
 @media (max-width: 1023px) {
   .intro .section__body {
     padding-top: 60px;
-    padding-bottom: 30px;
+    padding-bottom: 60px;
   }
 }
 @media (max-width: 767px) {
   .intro .section__body {
     padding-top: 20px;
-    padding-bottom: 30px;
+    padding-bottom: 60px;
     flex-direction: column;
     padding-inline: 15px;
   }
@@ -774,7 +774,7 @@ li:not(:last-child) .intro__pagination-button--active::after {
   display: flex;
   flex-direction: column;
   align-items: end;
-  padding-bottom: 30px;
+  padding-bottom: 190px;
 }
 @media (max-width: 1280px) {
   .features .section__body {
@@ -840,7 +840,7 @@ li:not(:last-child) .intro__pagination-button--active::after {
 .features__item::before {
   content: "";
   position: absolute;
-  top: 18px;
+  top: 6px;
   left: -40px;
   width: 14px;
   height: 14px;
@@ -1024,7 +1024,7 @@ summary::-moz-list-bullet {
   height: auto;
   overflow: hidden;
 }
-@media (max-width: 767px) {
+@media (max-width: 1023px) {
   .section-group {
     min-height: unset;
   }
@@ -1407,6 +1407,9 @@ summary::-moz-list-bullet {
   }
 }
 
+.footer {
+  padding-top: 60px;
+}
 @media (max-width: 1280px) {
   .footer {
     padding-inline: 20px;
@@ -1471,10 +1474,6 @@ summary::-moz-list-bullet {
 @media (max-width: 767px) {
   .footer__menu-list {
     gap: 30px;
-  }
-}
-@media (max-width: 480px) {
-  .footer__menu-list {
     flex-wrap: wrap;
     justify-content: center;
   }
@@ -1544,7 +1543,7 @@ summary::-moz-list-bullet {
   align-items: center;
   gap: 20px;
 }
-@media (max-width: 480px) {
+@media (max-width: 767px) {
   .footer__bottom {
     flex-direction: column;
     gap: 30px;
@@ -1561,7 +1560,7 @@ summary::-moz-list-bullet {
   align-items: center;
   gap: 30px;
 }
-@media (max-width: 480px) {
+@media (max-width: 767px) {
   .footer__policy-list {
     flex-direction: column;
   }
@@ -1569,7 +1568,7 @@ summary::-moz-list-bullet {
 .footer__policy-item {
   position: relative;
 }
-@media (min-width: 481px) {
+@media (min-width: 768px) {
   .footer__policy-item:not(:last-child)::after {
     content: "";
     position: absolute;
@@ -1581,7 +1580,7 @@ summary::-moz-list-bullet {
     right: -15px;
   }
 }
-@media (max-width: 480px) {
+@media (max-width: 767px) {
   .footer__policy-item:nth-child(2)::before {
     content: "";
     position: absolute;

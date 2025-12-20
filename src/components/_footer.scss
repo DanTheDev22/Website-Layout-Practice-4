@@ -2,6 +2,7 @@
 @use '../styles/mixins';
 
 .footer {
+  padding-top: 60px;
   @include media.desktop {
     padding-inline: 20px;
   }
@@ -56,12 +57,10 @@
 
       @include media.mobile {
         gap: 30px;
-      }
-
-      @include media.mobile-s {
         flex-wrap: wrap;
         justify-content: center;
       }
+
     }
 
     &-link {
@@ -116,7 +115,7 @@
     align-items: center;
     gap: 20px;
 
-    @include media.mobile-s {
+    @include media.mobile {
       flex-direction: column;
       gap: 30px;
     }
@@ -134,7 +133,7 @@
     align-items: center;
     gap: 30px;
 
-    @include media.mobile-s {
+    @include media.mobile {
       flex-direction: column;
     }
   }
@@ -142,7 +141,7 @@
   &__policy-item {
     position: relative;
 
-    @include media.mobile-s-above {
+    @include media.mobile-above {
       &:not(:last-child)::after {
         content: '';
         position: absolute;
@@ -155,7 +154,7 @@
       }
     }
 
-    @include media.mobile-s {
+    @include media.mobile {
       &:nth-child(2)::before {
         content: '';
         position: absolute;

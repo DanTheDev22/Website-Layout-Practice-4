@@ -8,7 +8,7 @@
   height: auto;
   overflow: hidden;
 
-  @include media.mobile {
+  @include media.tablet {
     min-height: unset;
   }
 }
